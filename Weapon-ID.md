@@ -25,6 +25,7 @@ You can find UID, damage ID, projectile ID, explosion damage ID, and explosion I
   4.4 [Energy-Based Stratagem](#energy-based-stratagem)<br/>
   4.5 [Corrosive](#corrosive)<br/>
   4.7 [Melee Stratagem](#melee-stratagem)<br/>
+  4.8 [Objective Stratagem](#objective-stratagem)<br/>
 
 
 
@@ -162,3 +163,8 @@ You can find UID, damage ID, projectile ID, explosion damage ID, and explosion I
 |   |   |
 :- | :- 
 | **CQC-1 One True Flag**<br/><img width="350" alt="CQC-1_One_True_Flag_Support_Render" src="https://github.com/user-attachments/assets/923c7012-922b-4eae-945e-1425f1cd96b0" /><br/>**UID**: `12750169196543686872`<br/>**Damage**: `DamageInfoType_StunLance` |   |
+
+### Objective Stratagem
+|   |   |
+:- | :- 
+| **Tactical Video Camera**<br/><img width="350" alt="Tactical_Video_Camera_Support_Render" src="https://github.com/user-attachments/assets/5f676b0e-a101-4f5f-bd85-35769a9e28f5" /><br/>**UID**: `3973443609256024694`<br/>**Damage**: `DMG_TYPE_547` |   |
