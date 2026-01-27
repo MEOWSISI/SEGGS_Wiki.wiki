@@ -164,7 +164,7 @@ You can find UID, damage ID, projectile ID, explosion damage ID, and explosion I
 ### Melee Stratagem
 |   |   |
 :- | :- 
-| **CQC-1 One True Flag**<br/><img width="350" alt="CQC-1_One_True_Flag_Support_Render" src="https://github.com/user-attachments/assets/923c7012-922b-4eae-945e-1425f1cd96b0" /><br/>**UID**: `12750169196543686872`<br/>**Damage**: `DamageInfoType_StunLance` | **CQC-9 Defoliation Tool**<br/><img width="350" alt="CQC-9_Defoliation_Tool_Support_Render" src="https://github.com/user-attachments/assets/e395e0ec-ce39-4d04-9104-4ba831f2065b" /><br/>**UID**: `13784670920243131812`<br/>**Damage**: `DMG_TYPE_470` |
+| **CQC-1 One True Flag**<br/><img width="350" alt="CQC-1_One_True_Flag_Support_Render" src="https://github.com/user-attachments/assets/923c7012-922b-4eae-945e-1425f1cd96b0" /><br/>**UID**: `12750169196543686872`<br/>**Damage**: `DamageInfoType_StunLance` | **CQC-9 Defoliation Tool**<br/><img width="350" alt="CQC-9_Defoliation_Tool_Support_Render" src="https://github.com/user-attachments/assets/e395e0ec-ce39-4d04-9104-4ba831f2065b" /><br/>**UID**: `13784670920243131812`<br/>**Damage**: `DamageInfoType_Chainsaw` |
 
 ### Objective Stratagem
 |   |   |
