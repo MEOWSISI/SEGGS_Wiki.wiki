@@ -171,4 +171,4 @@ You can find UID, damage ID, projectile ID, explosion damage ID, and explosion I
 ### Objective Stratagem
 |   |   |
 :- | :- 
-| **Tactical Video Camera**<br/><img width="350" alt="Tactical_Video_Camera_Support_Render" src="https://github.com/user-attachments/assets/5f676b0e-a101-4f5f-bd85-35769a9e28f5" /><br/>**UID**: `3973443609256024694`<br/>**Damage**: `DMG_TYPE_547` |   |
+| **Tactical Video Camera**<br/><img width="350" alt="Tactical_Video_Camera_Support_Render" src="https://github.com/user-attachments/assets/5f676b0e-a101-4f5f-bd85-35769a9e28f5" /><br/>**UID**: `3973443609256024694`<br/>**Damage**: `DamageInfoType_TacticalCamera`<br/>**Beam**: `BeamType_TacticalCamera` |   |
